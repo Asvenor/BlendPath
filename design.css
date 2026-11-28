@@ -2,8 +2,26 @@ html {
 font-family: "Fustat", sans-serif;
 }
 
+button {
+    font-family: "Fustat", sans-serif;
+}
+
 .logo {
     font-family: "Just Another Hand", cursive;
-    font-size: xx-large;
+    font-size: 40px;
     
+}
+
+.roadButton {
+    background-color: black;
+    border-radius: 15px;
+    color: white;
+    padding: 10px;
+}
+
+.buildButton {
+    background-color: black;
+    border-radius: 15px;
+    color: white;
+    padding: 10px;
 }
