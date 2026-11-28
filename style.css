@@ -1,0 +1,48 @@
+header {
+    background-color: orangered;
+    border-radius: 15px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 20px 30px;
+
+    
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+.buildLink {
+    justify-self: end;
+}
+
+.section1 {
+    
+    text-align: center;
+}
+
+.section2 {
+
+}
+
+.specSelects {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.specSelect {
+    text-align: center;
+    flex-basis: 30%;
+    box-sizing: border-box;
+    border: 1px black solid;
+    border-radius: 15px;
+}
+
+.section3 {
+    text-align: center;
+
+}
