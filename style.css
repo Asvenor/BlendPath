@@ -19,8 +19,9 @@ nav {
 }
 
 .section1 {
-    
+    line-height: 10px;
     text-align: center;
+    margin-bottom: 50px;
 }
 
 .section2 {
@@ -33,17 +34,70 @@ nav {
     flex-wrap: wrap;
     gap: 20px;
     justify-content: center;
+    margin-bottom: 40px;
 }
 
 .specSelect {
-    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
     flex-basis: 30%;
     box-sizing: border-box;
     border: 1px black solid;
     border-radius: 15px;
+    min-height: 130px;
+    padding: 16px;
+
+}
+
+.specSelect > a {
+    display: inline-flex;
+    align-self: center;
+    align-items: center;
+    gap: 6px;
 }
 
 .section3 {
     text-align: center;
+    line-height: 5px;
 
+}
+
+
+.divider {
+    opacity: 70%;
+    width: 600px;
+}
+
+.supportBlender {
+    text-align: center;
+    line-height: 20px;
+}
+
+.specHeader {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+}
+
+.specHeader h3 {
+    margin: 0;
+}
+
+.specInfo {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 6px;
+}
+
+.specInfo p, 
+.specInfo a {
+    margin: 0;
+}
+
+.arrowIcon {
+    width: 16px;
+    height: 16px;
 }

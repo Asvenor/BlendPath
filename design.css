@@ -17,6 +17,7 @@ button {
     border-radius: 15px;
     color: white;
     padding: 10px;
+    margin: 20px;
 }
 
 .buildButton {
@@ -24,4 +25,53 @@ button {
     border-radius: 15px;
     color: white;
     padding: 10px;
+    margin: 20px;
+}
+
+.titleMain {
+    font-size: 50px;
+    margin-top: 50px;
+}
+
+.quote1 {
+    font-size: 30px;
+}
+
+.pathsTitle {
+    font-size: 40px;
+    
+}
+
+.createPathTitle {
+    font-size: 40px;
+}
+
+.supportBlenderTitle {
+    font-size: 40px;
+}
+
+.specIcon {
+    display: flex;
+    flex-wrap: wrap;
+    width: 32px;
+    height: 32px;
+    margin: 10px 10px;
+    color: orangered;
+}
+
+.selectTitle {
+    
+    font-size: 20px;
+}
+
+a:link {
+    color: black;
+}
+
+a {
+    color: black;
+}
+
+a:hover {
+    color: orangered;
 }
