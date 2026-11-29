@@ -43,10 +43,11 @@ nav {
     gap: 12px;
     flex-basis: 30%;
     box-sizing: border-box;
-    border: 1px black solid;
+    border: 2px black solid;
     border-radius: 15px;
     min-height: 130px;
     padding: 16px;
+    
 
 }
 
