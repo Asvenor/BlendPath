@@ -102,3 +102,45 @@ nav {
     width: 16px;
     height: 16px;
 }
+
+.howItWorks {
+    width: 100%;
+}
+
+.howItWorksBox {
+    display: flex;
+    gap: 16px;
+    width: 100%;
+}
+
+.workStep {
+    border: 2px black solid;
+    border-radius: 15px;
+    display: inline-flex;
+    flex: 1;
+    padding: 0 20px;
+    min-width: 150px;
+    
+}
+
+.boxTitle {
+    font-size: 20px;
+}
+
+.boxTitle h3 {
+    margin: 0;
+}
+
+.boxInfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.workSymbol {
+    display: flex;
+    flex-wrap: wrap;
+    width: 32px;
+    height: 32px;
+    margin: 10px 10px;
+    color: orangered;
+}

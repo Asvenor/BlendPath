@@ -64,6 +64,12 @@ button {
     font-size: 20px;
 }
 
+.worksTitle {
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+}
+
 a:link {
     color: black;
 }
@@ -74,4 +80,8 @@ a {
 
 a:hover {
     color: orangered;
+}
+
+.supportBlender {
+    margin-bottom: 30px;
 }
