@@ -4,12 +4,18 @@ font-family: "Fustat", sans-serif;
 
 button {
     font-family: "Fustat", sans-serif;
+    cursor: pointer;
 }
 
 .logo {
     font-family: "Just Another Hand", cursive;
     font-size: 40px;
+    cursor: pointer;
     
+}
+
+.logo:hover {
+    color: black;
 }
 
 .roadButton {
@@ -84,4 +90,23 @@ a:hover {
 
 .supportBlender {
     margin-bottom: 30px;
+}
+
+button:hover {
+
+    color: black;
+    background-color: orangered;
+}
+
+.navLink {
+    background-color: black;
+    color: orangered;
+    padding: 5px 5px;
+    border-radius: 5px;
+}
+
+.navLink:hover {
+    background-color: orangered;
+    color: black;
+    cursor: pointer;
 }
